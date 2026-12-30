@@ -1,0 +1,26 @@
+[
+  {"id":"bread-cats","name":"แมวขนมปัง","shop":"ร้านปังปิ้งสตูดิโอ","kind":"พวงกุญแจอะคริลิก","price":60,"color":"#e5383b","capsule":"#ffb703","items":[
+    {"id":"toast","name":"น้องโทสต์","count":8,"start":6},
+    {"id":"bun","name":"น้องซาลาเปา","count":8,"start":7},
+    {"id":"croissant","name":"น้องครัวซองต์","count":7,"start":5},
+    {"id":"donut","name":"น้องโดนัท","count":6,"start":4},
+    {"id":"goldloaf","name":"ปังทองคำ","count":1,"start":1,"secret":true}]},
+  {"id":"next-door-ghosts","name":"ผีน้อยข้างบ้าน","shop":"บ้านเลขที่ 13","kind":"อาร์ตทอยจิ๋ว 4 ซม.","price":120,"color":"#3a3a8c","capsule":"#b8a1ff","items":[
+    {"id":"sheet","name":"ผีผ้าห่ม","count":7,"start":7},
+    {"id":"umbrella","name":"ผีร่มแดง","count":6,"start":6},
+    {"id":"lantern","name":"ผีโคมไฟ","count":6,"start":5},
+    {"id":"candle","name":"ผีเทียนไข","count":4,"start":4},
+    {"id":"moonghost","name":"ผีพระจันทร์","count":1,"start":1,"secret":true}]},
+  {"id":"sleepy-plants","name":"ต้นไม้ขี้เซา","shop":"สวนหลังห้อง","kind":"แม่เหล็กติดตู้เย็น","price":50,"color":"#2a9d5c","capsule":"#ff8fab","items":[
+    {"id":"cactus","name":"กระบองเพชรงีบ","count":10,"start":5},
+    {"id":"mushroom","name":"เห็ดหาว","count":10,"start":6},
+    {"id":"sprout","name":"ถั่วงอกตื่นสาย","count":9,"start":3},
+    {"id":"tulip","name":"ทิวลิปหลับลึก","count":6,"start":2},
+    {"id":"clover","name":"โคลเวอร์สี่แฉก","count":1,"start":1,"secret":true}]},
+  {"id":"pocket-sea","name":"ทะเลในกระเป๋า","shop":"คลื่นลูกเล็ก","kind":"เข็มกลัดผ้าปัก","price":80,"color":"#0a85c2","capsule":"#ffd166","items":[
+    {"id":"whale","name":"วาฬอ้วน","count":6,"start":1},
+    {"id":"jelly","name":"แมงกะพรุนวุ้น","count":6,"start":1},
+    {"id":"puffer","name":"ปักเป้างอน","count":5,"start":0},
+    {"id":"crab","name":"ปูใจดี","count":4,"start":1},
+    {"id":"pearl","name":"หอยมุกสีรุ้ง","count":1,"start":1,"secret":true}]}
+]
